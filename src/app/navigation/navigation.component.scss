@@ -1,0 +1,95 @@
+/* nav section */
+  .top_nav {
+    background: #FFF;
+    color: #545b5e;
+    min-height: 5.000em;
+    padding: 0;
+    div.title {
+      cursor: pointer;
+      float: left;
+      font-family: 'Merriweather', serif;
+      margin: 10px 0 10px 10px;
+      a {
+        color: #545b5e;
+      }
+      p {
+        &.main {
+          font-size: 3.5em;
+          line-height: normal;
+        }
+        &.sub {
+          font-family: 'Open Sans', sans-serif;
+          font-size: 1.5em;
+          line-height: 0.8em;
+        }
+      }
+    }
+  }
+
+  .nav_items {
+    float: right;
+    margin: 0;
+    ul {
+      font-family: 'Raleway', sans-serif;
+      font-size: 1.500em;
+      font-weight: 300;
+      margin: 1.6em 4.188em 0 0;
+      li {
+        background: #FFF;
+        color: #515b5e;
+        cursor: pointer;
+        display: inline-block;
+        position: relative;
+        vertical-align: middle;
+        padding: 0.625em;
+        -webkit-transition: background 0.3s, color 0.3s linear;
+        -moz-transition: background 0.3s, color 0.3s linear;
+        -ms-transition: background 0.3s, color 0.3s linear;
+        -o-transition: background 0.3s, color 0.3s linear;
+        transition: background 0.3s, color 0.3s linear;
+        &:hover {
+          background-color: #0c7693;
+          color: #FFF;
+        }
+        a {
+          color: #515b5e;
+        }
+        &:hover a {
+          color: #FFF;
+        }
+        div.submenu {
+          background: #0c7693;
+          color: #FFF;
+          display: none;
+          font-size: 0.65em;
+          left: 0;
+          position: absolute;
+          top: 3.75em;
+          width: 174px;
+          z-index: 1;
+        }
+        &:hover div.submenu {
+          display: block;
+        }
+        div.submenu a {
+          color: #FFF;
+          display: block;
+          padding: 10px;
+          &:hover {
+            background: #2b92b8;
+          }
+        }
+        + li {
+          display: inline-block;
+          margin-left: 1.5em;
+          vertical-align: middle;
+        }
+        &.active {
+          color: #ddb545;
+        }
+        &.practice div.submenu {
+          width: 230px;
+        }
+      }
+    }
+  }
