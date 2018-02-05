@@ -11,7 +11,7 @@ export class HomeComponent implements OnInit {
     nickHero: string;
 
     constructor() {
-        const imageBase = '/assets/images/';
+        const imageBase = 'assets/images/';
         this.nickHero = imageBase + 'img_hero.png';
         this.aboutItems = [
             new AboutItem('Divorce', imageBase + 'img_family_law.png', 'divorce'),
