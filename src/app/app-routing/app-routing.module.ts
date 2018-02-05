@@ -13,11 +13,11 @@ const routes: Routes = [
         component: HomeComponent,
     },
     {
-        path: pageBase + '/contact',
+        path: pageBase + 'contact',
         component: ContactComponent
     },
     {
-        path: pageBase + '/nick_mermiges',
+        path: pageBase + 'nick_mermiges',
         component: NickMermigesComponent
     },
 ];
