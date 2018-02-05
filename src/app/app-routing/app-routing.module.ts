@@ -1,10 +1,10 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import {ContactComponent} from '../contact/contact.component';
+import {ContactComponent} from '../pages/contact/contact.component';
 
-import {HomeComponent} from '../home/home.component';
+import {HomeComponent} from '../pages/home/home.component';
 import {RouterModule, Routes} from '@angular/router';
-import {NickMermigesComponent} from '../nick-mermiges/nick-mermiges.component';
+import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.component';
 
 const pageBase = 'page/';
 const routes: Routes = [

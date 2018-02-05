@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import {AboutItem} from '../about-item';
+import {AboutItem} from '../../about-item';
 
 @Component({
     selector: 'app-home',

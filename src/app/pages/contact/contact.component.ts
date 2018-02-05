@@ -15,7 +15,7 @@ export class ContactComponent implements OnInit {
     message: string;
 
     constructor(private http: HttpClient) {
-        this.mailerLocation = '/assets/php/mailer.php';
+        this.mailerLocation = 'assets/php/mailer.php';
     }
 
     ngOnInit() {

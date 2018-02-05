@@ -8,7 +8,7 @@ import { Component, OnInit } from '@angular/core';
 export class NickMermigesComponent implements OnInit {
     nickImage: string;
     constructor() {
-        this.nickImage = '/assets/images/img_hero.png';
+        this.nickImage = 'assets/images/img_hero.png';
     }
 
     ngOnInit() {
