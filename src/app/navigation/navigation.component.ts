@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import {Component, OnInit} from '@angular/core';
 import {Link} from '../link';
 
 @Component({
@@ -8,7 +8,6 @@ import {Link} from '../link';
 })
 export class NavigationComponent implements OnInit {
     links: Link[];
-
 
     constructor() {
         const hrefBase = 'page/';
