@@ -3,7 +3,7 @@ import { Component, OnInit } from '@angular/core';
 @Component({
     selector: 'app-nick-mermiges',
     templateUrl: './nick-mermiges.component.html',
-    styleUrls: ['./nick-mermiges.component.css']
+    styleUrls: ['./nick-mermiges.component.scss']
 })
 export class NickMermigesComponent implements OnInit {
     nickImage: string;
