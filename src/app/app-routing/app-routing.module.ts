@@ -1,23 +1,23 @@
 import { NgModule } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import {APP_BASE_HREF, CommonModule} from '@angular/common';
 import {ContactComponent} from '../pages/contact/contact.component';
 
 import {HomeComponent} from '../pages/home/home.component';
 import {RouterModule, Routes} from '@angular/router';
 import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.component';
 
-const pageBase = 'page/';
+const pageBase = APP_BASE_HREF + '/page/';
 const routes: Routes = [
     {
         path: '',
         component: HomeComponent,
     },
     {
-        path: 'page/contact',
+        path: pageBase + '/contact',
         component: ContactComponent
     },
     {
-        path: 'page/nick_mermiges',
+        path: pageBase + '/nick_mermiges',
         component: NickMermigesComponent
     },
 ];
