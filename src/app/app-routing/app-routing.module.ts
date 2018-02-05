@@ -6,7 +6,7 @@ import {HomeComponent} from '../pages/home/home.component';
 import {RouterModule, Routes} from '@angular/router';
 import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.component';
 
-const pageBase = APP_BASE_HREF + '/page/';
+const pageBase = 'page/';
 const routes: Routes = [
     {
         path: '',

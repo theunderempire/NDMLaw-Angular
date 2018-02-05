@@ -11,7 +11,7 @@ export class NavigationComponent implements OnInit {
 
 
     constructor() {
-        const hrefBase = '/page/';
+        const hrefBase = 'page/';
 
         this.links = [
             new Link('Who We Are', hrefBase + 'nick_mermiges'),

@@ -24,7 +24,7 @@
 
       <!--{{#about_items}}-->
       <div *ngFor="let aboutItem of aboutItems" class="square practice_item">
-        <a href="/page/{{aboutItem.page}}/">
+        <a href="page/{{aboutItem.page}}/">
           <h4>{{aboutItem.title}}</h4>
           <div class="image_spacer">
             <img [src]="aboutItem.image" alt="">
