@@ -6,7 +6,7 @@ import {Link} from '../link';
     templateUrl: './navigation.component.html',
     styleUrls: ['./navigation.component.scss'],
     encapsulation: ViewEncapsulation.None
-})c
+})
 export class NavigationComponent implements OnInit {
     links: Link[];
 
