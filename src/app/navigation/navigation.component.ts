@@ -1,5 +1,6 @@
 import {Component, OnInit, ViewEncapsulation} from '@angular/core';
 import {Link} from '../link';
+import {PageLinkService} from '../page-link.service';
 
 @Component({
     selector: 'app-navigation',
@@ -11,18 +12,16 @@ export class NavigationComponent implements OnInit {
     links: Link[];
 
     constructor() {
-        const hrefBase = 'page/';
-
         this.links = [
-            new Link('Who We Are', hrefBase + 'nick_mermiges'),
+            new Link('Who We Are', PageLinkService.getPageLink('nick_mermiges')),
             new Link('What We Practice', '0', [
-                new Link('Divorce', hrefBase + 'divorce/'),
-                new Link('Custody', hrefBase + 'custody/'),
-                new Link('Personal Injury', hrefBase + 'personal/'),
-                new Link('Civil Litigation', hrefBase + 'civil/'),
+                new Link('Divorce', PageLinkService.getPageLink('divorce')),
+                new Link('Custody', PageLinkService.getPageLink('custody')),
+                new Link('Personal Injury', PageLinkService.getPageLink('personal')),
+                new Link('Civil Litigation', PageLinkService.getPageLink('civil')),
             ]),
-            new Link('Resources', hrefBase + 'resources'),
-            new Link('Contact', hrefBase + 'contact')
+            new Link('Resources', PageLinkService.getPageLink('resources')),
+            new Link('Contact', PageLinkService.getPageLink('contact'))
         ];
     }
 

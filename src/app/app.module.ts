@@ -6,11 +6,16 @@ import { NgModule } from '@angular/core';
 import { AppComponent } from './app.component';
 import { NavigationComponent } from './navigation/navigation.component';
 import { HeroComponent } from './hero/hero.component';
+import {PageLinkService} from './page-link.service';
 import { HomeComponent } from './pages/home/home.component';
 import {AppRoutingModule} from './app-routing/app-routing.module';
 import { FooterComponent } from './footer/footer.component';
 import { NickMermigesComponent } from './pages/nick-mermiges/nick-mermiges.component';
 import { ContactComponent } from './pages/contact/contact.component';
+import { DivorceComponent } from './divorce/divorce.component';
+import { CustodyComponent } from './custody/custody.component';
+import { PersonalInjuryComponent } from './personal-injury/personal-injury.component';
+import { CivilLitigationComponent } from './civil-litigation/civil-litigation.component';
 
 
 @NgModule({
@@ -21,7 +26,11 @@ import { ContactComponent } from './pages/contact/contact.component';
         HomeComponent,
         FooterComponent,
         NickMermigesComponent,
-        ContactComponent
+        ContactComponent,
+        DivorceComponent,
+        CustodyComponent,
+        PersonalInjuryComponent,
+        CivilLitigationComponent
     ],
     imports: [
         AppRoutingModule,
@@ -29,7 +38,9 @@ import { ContactComponent } from './pages/contact/contact.component';
         FormsModule,
         HttpClientModule
     ],
-    providers: [],
+    providers: [
+        PageLinkService
+    ],
     bootstrap: [AppComponent]
 })
 export class AppModule { }

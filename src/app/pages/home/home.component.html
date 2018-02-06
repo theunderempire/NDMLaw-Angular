@@ -19,12 +19,12 @@
 
       <div class="square title">
         <h3>What We Practice</h3>
-        <p>Nick Mermiges has broad and deep experience handling all kinds of criminal, civil  and family court cases. His practice areas include <a href="/page/divorce/">Divorce</a>, <a href="/page/custody/">Custody</a>, <a href="/page/personal/">Personal Injury</a>, and <a href="/page/civil/">Civil Litigation</a>.</p>
+        <p>Nick Mermiges has broad and deep experience handling all kinds of criminal, civil  and family court cases. His practice areas include <a href="/page/divorce">Divorce</a>, <a href="/page/custody">Custody</a>, <a href="/page/personal">Personal Injury</a>, and <a href="/page/civil">Civil Litigation</a>.</p>
       </div>
 
       <!--{{#about_items}}-->
       <div *ngFor="let aboutItem of aboutItems" class="square practice_item">
-        <a href="page/{{aboutItem.page}}/">
+        <a href="{{getPageLink(aboutItem.page)}}">
           <h4>{{aboutItem.title}}</h4>
           <div class="image_spacer">
             <img [src]="aboutItem.image" alt="">
