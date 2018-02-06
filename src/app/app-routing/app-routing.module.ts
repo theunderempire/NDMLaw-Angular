@@ -9,6 +9,7 @@ import {ContactComponent} from '../pages/contact/contact.component';
 import {HomeComponent} from '../pages/home/home.component';
 import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.component';
 import {PersonalInjuryComponent} from '../personal-injury/personal-injury.component';
+import {ResourcesComponent} from '../resources/resources.component';
 
 const linkService = new PageLinkService();
 
@@ -41,6 +42,10 @@ const routes = [
     {
         path: linkService.getPageLink('civil'),
         component: CivilLitigationComponent
+    },
+    {
+        path: linkService.getPageLink('resources'),
+        component: ResourcesComponent
     },
     {
         path: '**',

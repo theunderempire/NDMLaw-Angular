@@ -16,6 +16,7 @@ import { DivorceComponent } from './divorce/divorce.component';
 import { CustodyComponent } from './custody/custody.component';
 import { PersonalInjuryComponent } from './personal-injury/personal-injury.component';
 import { CivilLitigationComponent } from './civil-litigation/civil-litigation.component';
+import { ResourcesComponent } from './resources/resources.component';
 
 
 @NgModule({
@@ -30,7 +31,8 @@ import { CivilLitigationComponent } from './civil-litigation/civil-litigation.co
         DivorceComponent,
         CustodyComponent,
         PersonalInjuryComponent,
-        CivilLitigationComponent
+        CivilLitigationComponent,
+        ResourcesComponent
     ],
     imports: [
         AppRoutingModule,
