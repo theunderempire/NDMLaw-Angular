@@ -1,4 +1,5 @@
 import {Component, OnInit, ViewEncapsulation} from '@angular/core';
+import {PageLinkService} from '../page-link.service';
 
 @Component({
     selector: 'app-hero',
@@ -7,8 +8,7 @@ import {Component, OnInit, ViewEncapsulation} from '@angular/core';
     encapsulation: ViewEncapsulation.None
 })
 export class HeroComponent implements OnInit {
-
-    constructor() { }
+    constructor(public linkService: PageLinkService) {}
 
     ngOnInit() {}
 }

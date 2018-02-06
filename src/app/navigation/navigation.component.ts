@@ -11,17 +11,17 @@ import {PageLinkService} from '../page-link.service';
 export class NavigationComponent implements OnInit {
     links: Link[];
 
-    constructor() {
+    constructor(private linkService: PageLinkService) {
         this.links = [
-            new Link('Who We Are', PageLinkService.getPageLink('nick_mermiges')),
+            new Link('Who We Are', linkService.getPageLink('nick_mermiges')),
             new Link('What We Practice', '0', [
-                new Link('Divorce', PageLinkService.getPageLink('divorce')),
-                new Link('Custody', PageLinkService.getPageLink('custody')),
-                new Link('Personal Injury', PageLinkService.getPageLink('personal')),
-                new Link('Civil Litigation', PageLinkService.getPageLink('civil')),
+                new Link('Divorce', linkService.getPageLink('divorce')),
+                new Link('Custody', linkService.getPageLink('custody')),
+                new Link('Personal Injury', linkService.getPageLink('personal')),
+                new Link('Civil Litigation', linkService.getPageLink('civil')),
             ]),
-            new Link('Resources', PageLinkService.getPageLink('resources')),
-            new Link('Contact', PageLinkService.getPageLink('contact'))
+            new Link('Resources', linkService.getPageLink('resources')),
+            new Link('Contact', linkService.getPageLink('contact'))
         ];
     }
 

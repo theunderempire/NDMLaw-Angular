@@ -11,10 +11,8 @@ import {AboutItem} from '../../about-item';
 export class HomeComponent implements OnInit {
     aboutItems: AboutItem[];
     nickHero: string;
-    linkService: any;
 
-    constructor() {
-        this.linkService = PageLinkService.getPageLink;
+    constructor(public linkService: PageLinkService) {
         const imageBase = 'assets/images/';
         this.nickHero = imageBase + 'img_hero.png';
         this.aboutItems = [
@@ -23,15 +21,6 @@ export class HomeComponent implements OnInit {
             new AboutItem('Personal Injury', imageBase + 'img_personal_injury.png', 'personal'),
             new AboutItem('Civil Litigation', imageBase + 'img_civil_litigation.png', 'civil')
         ];
-    }
-
-    /**
-     * Returns a page uri from page name
-     * @param {string} page
-     * @return {any}
-     */
-    getPageLink(page: string) {
-        return this.linkService(page);
     }
 
     ngOnInit() {}

@@ -10,6 +10,8 @@ import {HomeComponent} from '../pages/home/home.component';
 import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.component';
 import {PersonalInjuryComponent} from '../personal-injury/personal-injury.component';
 
+const linkService = new PageLinkService();
+
 const routes = [
     {
         path: '',
@@ -17,27 +19,27 @@ const routes = [
         component: HomeComponent,
     },
     {
-        path: PageLinkService.getPageLink('contact'),
+        path: linkService.getPageLink('contact'),
         component: ContactComponent
     },
     {
-        path: PageLinkService.getPageLink('nick_mermiges'),
+        path: linkService.getPageLink('nick_mermiges'),
         component: NickMermigesComponent
     },
     {
-        path: PageLinkService.getPageLink('divorce'),
+        path: linkService.getPageLink('divorce'),
         component: DivorceComponent
     },
     {
-        path: PageLinkService.getPageLink('custody'),
+        path: linkService.getPageLink('custody'),
         component: CustodyComponent
     },
     {
-        path: PageLinkService.getPageLink('personal'),
+        path: linkService.getPageLink('personal'),
         component: PersonalInjuryComponent
     },
     {
-        path: PageLinkService.getPageLink('civil'),
+        path: linkService.getPageLink('civil'),
         component: CivilLitigationComponent
     },
     {
