@@ -473,20 +473,11 @@ ul.dotted {
   padding-top: 13%;
 }
 
-@media only screen and (max-width: 1350px) {
-  div.top_nav div.title p.main {
-    font-size: 2.8em;
-  }
-}
-
 @media only screen and (max-width: 1270px) {
   /*
     MAYBE SWITCH THESE TO BODY,
     MAY HAVE MORE CONTROL THIS WAY THOUGH
   */
-  .top_nav, div.hero_section, .footer {
-    font-size: 12px;
-  }
   div.hero_section div.btns {
     font-size: 1em;
   }
@@ -507,32 +498,6 @@ ul.dotted {
 }
 
 @media only screen and (max-width: 990px) {
-  div {
-    &.top_nav {
-      div.title {
-        p.sub {
-          line-height: 1.2em;
-        }
-        float: none;
-        margin: 0;
-        text-align: center;
-        width: 100%;
-      }
-      background: #FFF;
-      color: #545b5e;
-      min-height: 5.000em;
-      padding: 20px 0 0 0;
-    }
-    &.nav_items {
-      float: none;
-      margin: 0;
-      text-align: center;
-      width: 100%;
-      ul {
-        margin: 20px auto;
-      }
-    }
-  }
   /* square layout */
   .square {
     &:nth-child(2n) {
@@ -634,9 +599,6 @@ ul.dotted {
     &.content_section {
       margin: 0;
     }
-    &.top_nav div.title p.main {
-      font-size: 3em;
-    }
     &.resource_items_container div {
       &.left, &.right {
         width: 100%;
@@ -690,9 +652,6 @@ ul.dotted {
     white-space: normal;
   }
   div {
-    &.top_nav div.title p.sub {
-      font-size: 1.2em;
-    }
     &.nav_items ul {
       margin-bottom: 0;
       li {
