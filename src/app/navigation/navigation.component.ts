@@ -4,7 +4,7 @@ import {Link} from '../link';
 @Component({
     selector: 'app-navigation',
     templateUrl: './navigation.component.html',
-    styleUrls: ['./navigation.component.scss'],
+    styleUrls: ['./navigation.component.css'],
     encapsulation: ViewEncapsulation.None
 })
 export class NavigationComponent implements OnInit {
