@@ -1,5 +1,5 @@
 import { NgModule } from '@angular/core';
-import {APP_BASE_HREF, CommonModule} from '@angular/common';
+import {CommonModule} from '@angular/common';
 import {ContactComponent} from '../pages/contact/contact.component';
 
 import {HomeComponent} from '../pages/home/home.component';

@@ -12,6 +12,5 @@ export class NickMermigesComponent implements OnInit {
         this.nickImage = 'assets/images/img_hero.png';
     }
 
-    ngOnInit() {
-    }
+    ngOnInit() {}
 }
