@@ -3,7 +3,6 @@ import {CommonModule} from '@angular/common';
 import {CivilLitigationComponent} from '../civil-litigation/civil-litigation.component';
 import {CustodyComponent} from '../custody/custody.component';
 import {DivorceComponent} from '../divorce/divorce.component';
-import {PageLinkService} from '../page-link.service';
 import {RouterModule} from '@angular/router';
 import {ContactComponent} from '../pages/contact/contact.component';
 import {HomeComponent} from '../pages/home/home.component';
@@ -11,8 +10,7 @@ import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.compon
 import {PersonalInjuryComponent} from '../personal-injury/personal-injury.component';
 import {ResourcesComponent} from '../resources/resources.component';
 
-const linkService = new PageLinkService();
-
+const pageBase = 'page/';
 const routes = [
     {
         path: '',
@@ -20,31 +18,31 @@ const routes = [
         component: HomeComponent,
     },
     {
-        path: linkService.getPageLink('contact'),
+        path: pageBase + 'contact',
         component: ContactComponent
     },
     {
-        path: linkService.getPageLink('nick_mermiges'),
+        path: pageBase + 'nick_mermiges',
         component: NickMermigesComponent
     },
     {
-        path: linkService.getPageLink('divorce'),
+        path: pageBase + 'divorce',
         component: DivorceComponent
     },
     {
-        path: linkService.getPageLink('custody'),
+        path: pageBase + 'custody',
         component: CustodyComponent
     },
     {
-        path: linkService.getPageLink('personal'),
+        path: pageBase + 'personal',
         component: PersonalInjuryComponent
     },
     {
-        path: linkService.getPageLink('civil'),
+        path: pageBase + 'civil',
         component: CivilLitigationComponent
     },
     {
-        path: linkService.getPageLink('resources'),
+        path: pageBase + 'resources',
         component: ResourcesComponent
     },
     {
