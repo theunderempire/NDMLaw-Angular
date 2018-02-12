@@ -17,6 +17,9 @@ import { CustodyComponent } from './custody/custody.component';
 import { PersonalInjuryComponent } from './personal-injury/personal-injury.component';
 import { CivilLitigationComponent } from './civil-litigation/civil-litigation.component';
 import { ResourcesComponent } from './resources/resources.component';
+import { PapersComponent } from './papers/papers.component';
+import {VideosService} from './videos.service';
+import { VideosComponent } from './videos/videos.component';
 
 
 @NgModule({
@@ -32,7 +35,9 @@ import { ResourcesComponent } from './resources/resources.component';
         CustodyComponent,
         PersonalInjuryComponent,
         CivilLitigationComponent,
-        ResourcesComponent
+        ResourcesComponent,
+        PapersComponent,
+        VideosComponent
     ],
     imports: [
         AppRoutingModule,
@@ -41,7 +46,8 @@ import { ResourcesComponent } from './resources/resources.component';
         HttpClientModule
     ],
     providers: [
-        PageLinkService
+        PageLinkService,
+        VideosService
     ],
     bootstrap: [AppComponent]
 })

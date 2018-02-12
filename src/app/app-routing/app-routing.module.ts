@@ -7,8 +7,10 @@ import {RouterModule} from '@angular/router';
 import {ContactComponent} from '../pages/contact/contact.component';
 import {HomeComponent} from '../pages/home/home.component';
 import {NickMermigesComponent} from '../pages/nick-mermiges/nick-mermiges.component';
+import {PapersComponent} from '../papers/papers.component';
 import {PersonalInjuryComponent} from '../personal-injury/personal-injury.component';
 import {ResourcesComponent} from '../resources/resources.component';
+import {VideosComponent} from '../videos/videos.component';
 
 const pageBase = 'page/';
 const routes = [
@@ -44,6 +46,14 @@ const routes = [
     {
         path: pageBase + 'resources',
         component: ResourcesComponent
+    },
+    {
+        path: pageBase + 'resources/papers/:paper',
+        component: PapersComponent
+    },
+    {
+        path: pageBase + 'resources/videos/:video',
+        component: VideosComponent
     },
     {
         path: '**',

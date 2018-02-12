@@ -381,17 +381,24 @@ div {
       }
     }
   }
-  &.video_wrapper {
-    position: relative;
-    padding-bottom: 75%;
-    /* 16:9 */
-    height: 0;
-    iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
+  &.video_container {
+    margin: 60px auto;
+    width: 100%;
+    max-width: 560px;
+    text-align: center;
+
+    .video_wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      text-align: center;
+      iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
     }
   }
   &.paper_wrapper {

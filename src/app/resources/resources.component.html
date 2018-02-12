@@ -7,7 +7,7 @@
         <h4>Videos</h4>
         <ul>
           <li *ngFor="let video of videos">
-            <a class="resource_link" (click)="resourceClick(video)" href="#">{{video.description}}</a>
+            <a href="page/resources/videos/{{video.id}}">{{video.description}}</a>
           </li>
         </ul>
       </div>
@@ -15,7 +15,7 @@
         <h4>Papers</h4>
         <ul>
           <li *ngFor="let paper of papers">
-            <a class="" href="/page/resources/papers/{{paper.id}}/">{{paper.description}}</a>
+            <a href="page/resources/papers/{{paper.id}}">{{paper.description}}</a>
           </li>
         </ul>
       </div>
