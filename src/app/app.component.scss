@@ -402,8 +402,10 @@ div {
     }
   }
   &.paper_wrapper {
+    margin: 0 auto;
     max-width: 920px;
     width: 95%;
+
     table {
       border: 1px solid;
       border-collapse: collapse;

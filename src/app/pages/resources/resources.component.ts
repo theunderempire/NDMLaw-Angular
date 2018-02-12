@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import {Resource} from '../resource';
+import {Resource} from '../../resource';
 
 @Component({
     selector: 'app-resources',

@@ -26,7 +26,6 @@ export class VideosComponent implements OnInit {
         private sanitizer: DomSanitizer
     ) {
         this.activeVideo = videosService.getVideo(this.route.snapshot.paramMap.get('video'));
-        console.log(this.activeVideo);
     }
 
     /**
