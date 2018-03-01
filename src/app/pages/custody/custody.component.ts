@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import {PageLinkService} from '../page-link.service';
+import {PageLinkService} from '../../global/page-link.service';
 
 @Component({
     selector: 'app-custody',

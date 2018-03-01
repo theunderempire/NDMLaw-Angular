@@ -1,6 +1,6 @@
 import {Component, OnInit, ViewEncapsulation} from '@angular/core';
-import {PageLinkService} from '../../page-link.service';
-import {AboutItem} from '../../about-item';
+import {PageLinkService} from '../../global/page-link.service';
+import {AboutItem} from '../about-item';
 
 @Component({
     selector: 'app-home',
